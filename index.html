@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mphukira Nursery School Poster</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom fonts and enhancements */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #D9EDFD 0%, #A5D8FF 100%);
+      color: #1e293b; /* slate-800 */
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+    }
+    .poster {
+      background: white;
+      border-radius: 1rem;
+      width: 375px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .logo-container {
+      background-color: #1e40af; /* Blue-900 */
+      width: 64px;
+      height: 64px;
+      border-radius: 1.5rem;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 0.5rem;
+      box-shadow: 0 4px 12px rgba(30,64,175,0.5);
+    }
+    /* Book stack icon from SVG inline for crispness */
+    .logo-container svg {
+      width: 36px;
+      height: 36px;
+      fill: #fbbf24; /* amber-400 */
+      filter: drop-shadow(0 1px 1px rgba(0,0,0,0.15));
+    }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #1e3a8a; /* Blue-800 */
+      text-align: center;
+      text-shadow: 0 0 6px #a5d8ff;
+    }
+    .subtitle {
+      text-align: center;
+      font-weight: 600;
+      color: #3730a3; /* Indigo-700 */
+      text-shadow: 0 0 3px #c7d2fe;
+    }
+    .location-contact {
+      background-color: #eff6ff;
+      padding: 1rem;
+      border-radius: 0.75rem;
+      box-shadow: inset 0 0 6px #a5d8ff;
+      font-size: 0.875rem;
+      color: #334155; /* slate-700 */
+      line-height: 1.4;
+    }
+    .contact-info > p {
+      margin-bottom: 0.25rem;
+      font-weight: 600;
+    }
+    .contact-info a {
+      color: #2563eb; /* Blue 600 */
+      text-decoration: underline;
+    }
+    .image-kids-container {
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+      max-height: 200px;
+      position: relative;
+    }
+    .image-kids-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+  <section class="poster" role="region" aria-label="Mphukira Nursery School Poster">
+    <div class="logo-container" aria-hidden="true" title="Books logo representing education">
+      <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" role="img" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 10v44l24-12-24-12zM56 10v44L32 42l24-12zM32 38l17.5-8.75L32 20l-17.5 8.75L32 38z" />
+      </svg>
+    </div>
+
+    <h1 tabindex="0">Mphukira Nursery School</h1>
+    <p class="subtitle" tabindex="0">Located at St George Anglican Church, PO Box 39, Nkhata Bay</p>
+
+    <div class="location-contact" tabindex="0" aria-label="Contact information">
+      <div class="contact-info">
+        <p>Email: <a href="mailto:agathachapemachapema@gmail.com">agathachapemachapema@gmail.com</a></p>
+        <p>Phone: <a href="tel:0887294444">0887294444</a> | <a href="tel:0987344932">0987344932</a></p>
+      </div>
+    </div>
+
+    <div class="image-kids-container" aria-label="Black children in school uniforms">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/48bb129a-67e3-4d5f-8f80-47d64fab333e.png" 
+           alt="Black children wearing green checked school uniforms with dark green collar and trims, standing outdoors smiling and happy" 
+           onerror="this.onerror=null;this.src='https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/69a1892a-e5dd-41cf-b9c3-b00cdb50d0b3.png';" />
+    </div>
+  </section>
+</body>
+</html>
+
